@@ -4,7 +4,7 @@
 <tr>
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · hajuanas92-code</sub></p>
-<h1>hajuanas92-code</h1>
+<h1>ANAS NAZIR HAJU</h1>
 <h2>Backend or systems engineer</h2>
 <p>Building useful software and sharing the work in public.</p>
 <p><strong>● Building and sharing work in public</strong></p>
